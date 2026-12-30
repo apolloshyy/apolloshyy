@@ -4,7 +4,7 @@
 
 ## 🔭 Hello, I’m Arzu (she/her)
 
-I hold a **B.Sc. in Mathematics** and I’m preparing for a **Master’s in Data Science & AI Engineering in Germany**.
+I hold a **B.Sc. in Mathematics** and I’m preparing for a **Master’s in Data Science & AI Engineering**.
 
 > Math grad turning equations into weirdly fun AI apps. Currently building NLP & Data Science projects between coffee breaks. ☕
 
