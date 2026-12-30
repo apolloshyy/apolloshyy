@@ -35,3 +35,17 @@ I hold a **B.Sc. in Mathematics** and I’m preparing for a **Master’s in Data
 <p align="center">
   <sub>✦ &nbsp; Thanks for visiting my little corner of the universe. Clear skies! &nbsp; ✦</sub>
 </p>
+
+### 🌙 Meet Hera — My Late-Night Study Buddy
+
+<p align="center">
+  <img src="./assets/companion.svg" alt="Hera, an animated kawaii astronaut cat on a crescent moon" width="320" />
+  <br />
+  <sub><em>Hera keeps watch from the moon while I train models and stare at the night sky — hand-coded SVG + CSS.</em></sub>
+</p>
+
+<br />
+
+<p align="center">
+  <sub><em>ad astra per algorithm ✨</em></sub>
+</p>
